@@ -6,6 +6,8 @@
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/qa-auto-engineer-java
 
+ https://asciinema.org/connect/29164331-a1d9-4f5e-82ce-0aafe69076be 
+
 
 ## Стек
 
@@ -36,3 +38,5 @@ cd qa-auto-engineer-java-project-61
 ## О Хекслете
 
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
+запись Even --
+ https://asciinema.org/connect/29164331-a1d9-4f5e-82ce-0aafe69076be 
