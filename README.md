@@ -46,3 +46,5 @@ https://asciinema.org/connect/29164331-a1d9-4f5e-82ce-0aafe69076be
 https://asciinema.org/connect/29164331-a1d9-4f5e-82ce-0aafe69076be
 Запись Progression --
 https://asciinema.org/a/QDxznYwJDZfr5HZA
+Запись Prime --
+https://asciinema.org/a/NnMXo6AeWqPSwTUQ
