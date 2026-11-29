@@ -25,7 +25,8 @@ public class Engine {
                 return;
             }
 
-            Cli.congratulations();
         }
+
+        Cli.congratulations();
     }
 }
