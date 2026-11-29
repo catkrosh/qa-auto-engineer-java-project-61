@@ -11,9 +11,11 @@ public class App {
         System.out.print("Your choice: ");
         Scanner scanner = new Scanner(System.in);
         Integer gameNumber = scanner.nextInt();
-        Cli.getName();
         Game game;
         switch (gameNumber) {
+            case 1:
+                Cli.getName();
+                return;
             case 2:
                 game = new Even();
                 break;
@@ -23,7 +25,7 @@ public class App {
             default:
                 return;
         }
-
+        Cli.getName();
         Engine.start(game);
     }
 }
