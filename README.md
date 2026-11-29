@@ -44,3 +44,5 @@ cd qa-auto-engineer-java-project-61
 https://asciinema.org/connect/29164331-a1d9-4f5e-82ce-0aafe69076be
 Запись GCD --
 https://asciinema.org/connect/29164331-a1d9-4f5e-82ce-0aafe69076be
+Запись Progression --
+https://asciinema.org/a/QDxznYwJDZfr5HZA
