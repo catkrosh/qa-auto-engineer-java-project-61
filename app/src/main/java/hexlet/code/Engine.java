@@ -1,6 +1,6 @@
 package hexlet.code;
+
 import java.util.Scanner;
-import java.util.Random;
 
 public class Engine {
     public static void start(Game game) {
@@ -16,15 +16,18 @@ public class Engine {
             System.out.print("Your answer: ");
             String answer = scanner.next();
 
-            if (answer.equals(correct))
-            {
+            if (answer.equals(correct)) {
                 System.out.println("Correct!");
             } else {
-                System.out.println("'" + answer + "' is the wrong answer ;(. The correct answer was '"+correct+"'");
+                System.out.println(
+                        "'"
+                                + answer
+                                + "' is the wrong answer ;(. The correct answer was '"
+                                + correct
+                                + "'");
                 Cli.tryAgain();
                 return;
             }
-
         }
 
         Cli.congratulations();

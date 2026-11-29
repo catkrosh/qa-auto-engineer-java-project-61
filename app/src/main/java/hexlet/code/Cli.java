@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class Cli {
     public static String userName;
+
     public static void getName() {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Welcome to the Brain Games!");

@@ -1,6 +1,7 @@
 package hexlet.code;
 
 public interface Game {
-        String getRules();
-        String[] genRound();
+    String getRules();
+
+    String[] genRound();
 }

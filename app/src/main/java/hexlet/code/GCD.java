@@ -1,6 +1,7 @@
 package hexlet.code;
 
 import java.util.Random;
+
 public class GCD implements Game {
     @Override
     public String getRules() {

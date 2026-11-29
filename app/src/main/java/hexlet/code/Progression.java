@@ -1,6 +1,7 @@
 package hexlet.code;
 
 import java.util.Random;
+
 public class Progression implements Game {
     @Override
     public String getRules() {
@@ -24,9 +25,8 @@ public class Progression implements Game {
                 question += n;
             }
             question += " ";
-            n+=step;
+            n += step;
         }
-
 
         String[] rv = {question, correct};
         return rv;
